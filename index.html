@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>浅水生态三部曲 · 贝光 / 碧潭 / 潮生</title>
+<style>
+  :root{color-scheme:dark;--bg:#091117;--card:#111d26;--line:#1f3342;--ink:#eef6f9;--muted:#90aab8;--accent:#6be0cf;}
+  *{box-sizing:border-box} body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 0%,#122836,var(--bg) 60%);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei UI",system-ui,sans-serif;padding:40px 20px}
+  .wrap{max-width:1120px;margin:0 auto}
+  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:28px}
+  h1{margin:0;font-size:clamp(24px,3.2vw,36px);letter-spacing:.02em}
+  p.sub{margin:8px 0 0;color:var(--muted);font-size:14px}
+  .links a{color:var(--accent);text-decoration:none;font-size:13px;margin-left:16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+  .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,border-color .2s}
+  .card:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+  .body{padding:18px 20px 22px}
+  .tag{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  h2{margin:6px 0 8px;font-size:20px}
+  .desc{margin:0;font-size:13.5px;line-height:1.6;color:var(--muted)}
+  .cta{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>浅水生态交互三部曲</h1>
+      <p class="sub">Three.js · WebGL 2 · GLSL 水面焦散与程序化生态 · 点击水面可触发水花与生物互动</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/N0tANTi/intertidal-waterscapes">GitHub 源码 ↗</a>
+      <a href="https://note.archein.site/">ATELIER AI 展厅 ↗</a>
+    </div>
+  </header>
+  <div class="grid">
+    <a class="card" href="./beiguang/">
+      <img src="./beiguang-cover.jpg" alt="贝光 · 珍珠湾" />
+      <div class="body">
+        <div class="tag">30s · 原创钢琴与竖琴配乐</div>
+        <h2>贝光 · 珍珠湾</h2>
+        <p class="desc">弧形浅滩、蝴蝶鱼群与珠母虹彩扇贝。点击附近水面扇贝合壳，15–20 秒暖光掠过珍珠表面。</p>
+        <span class="cta">进入在线体验 →</span>
+      </div>
+    </a>
+    <a class="card" href="./bitan/">
+      <img src="./bitan-cover.jpg" alt="碧潭 · 溪石" />
+      <div class="body">
+        <div class="tag">30s · 原创古筝与洞箫溪景</div>
+        <h2>碧潭 · 溪石</h2>
+        <p class="desc">苔石深潭、红白溪虾与游动锦鲤。五声古筝配程序化溪流声景，点水惊虾后自然探回岩面。</p>
+        <span class="cta">进入在线体验 →</span>
+      </div>
+    </a>
+    <a class="card" href="./chaosheng/">
+      <img src="./chaosheng-cover.jpg" alt="潮生 · 寄居蟹" />
+      <div class="body">
+        <div class="tag">21s · 静音互动潮池</div>
+        <h2>潮生 · 寄居蟹</h2>
+        <p class="desc">斜向沙沟、海星海葵与虹彩螺壳寄居蟹，点击水面可观察寄居蟹回缩与再次探头。</p>
+        <span class="cta">进入在线体验 →</span>
+      </div>
+    </a>
+  </div>
+</div>
+</body>
+</html>
