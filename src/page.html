@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intertidal · 岩岸潮池</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#070c13;color:#edf8ff;font:13px system-ui;display:grid;place-items:center;height:100dvh;overflow:hidden}
+main{position:relative;width:min(100vw,160dvh);aspect-ratio:8/5}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+nav{position:absolute;bottom:4%;left:50%;transform:translate(-50%,4px);opacity:0;pointer-events:none;transition:.23s;display:flex;align-items:center;gap:12px;padding:9px 15px;background:#061923cf;backdrop-filter:blur(14px);border:1px solid #c4eaef45;border-radius:13px;white-space:nowrap}
+nav.show,nav:hover,nav:focus-within{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+button{color:inherit;background:transparent;border:none;cursor:pointer;font:inherit;padding:5px}
+button:hover,button:focus{color:#8ce8dc}
+time{font:12px monospace;color:#bad2d8}
+input{width:min(24vw,300px);accent-color:#98dccc}
+output{position:absolute;top:45%;left:10%;width:80%;text-align:center}
+@media(max-width:620px){nav{gap:2px;padding:6px;font-size:11px}time{display:none}}
+</style></head><body>
+<main><canvas aria-label="岩岸潮池，拖动环视，滚轮缩放，右键拖动平移"></canvas>
+<nav><button id="play" title="空格">暂停</button><button id="restart" title="R">重播</button>
+<input type="range" value="0" min="0" max="629" step="1" aria-label="视频帧"><time></time>
+<button id="mode" title="拖动环视，滚轮缩放，右键平移">自由观察</button>
+<button id="audioBtn" title="M">开声音</button></nav><output></output></main>
+<audio data-src="AUDIO_URI" preload="auto"></audio>
+<script>/*SCRIPT*/</script></body></html>

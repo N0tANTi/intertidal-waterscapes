@@ -1,0 +1,7 @@
+{
+  "hermit": ["chaosheng", "潮生 · 寄居蟹"],
+  "pearl": ["beiguang", "贝光 · 珍珠湾"],
+  "pearl30": ["beiguang30", "贝光 · 珍珠湾 · 30 秒版", 30, "pearl"],
+  "creek": ["bitan", "碧潭 · 溪石"],
+  "creek30": ["bitan30", "碧潭 · 溪石 · 30 秒版", 30, "creek"]
+}
